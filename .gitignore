@@ -1,0 +1,48 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtualenv ---
+.venv/
+venv/
+ENV/
+env/
+
+# --- Flask ---
+instance/
+.webassets-cache/
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Environment variables / secrets ---
+.env
+.env.*
+!.env.example
+
+# --- VS Code ---
+.vscode/
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# --- OS / Windows ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# --- macOS (por si acaso) ---
+.DS_Store
+
+# --- Coverage / testing ---
+.coverage
+htmlcov/
+.pytest_cache/
+
+# --- Build / packaging ---
+build/
+dist/
+*.egg-info/
